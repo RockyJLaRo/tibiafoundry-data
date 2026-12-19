@@ -1,0 +1,145 @@
+{
+ "schema": 2,
+ "publication": "06ba225f5ffee071",
+ "previous": "d7382226db6280c5",
+ "generated_at": "2026-12-19T13:42:51Z",
+ "generator": "TibiaFoundry tracker 2.8.1",
+ "source": "TibiaData (https://tibiadata.com/), collected by Tibia Foundry",
+ "layout": {
+  "base": "v1/",
+  "suffix": ".gz",
+  "encoding": "gzip",
+  "note": "Each file is gzip-compressed JSON with the shape of the tracker API's answer; fetch it with ?v=<dataset version>."
+ },
+ "index": {
+  "path": "files.json.gz",
+  "sha256": "ee13ddfe84b55338e445eec15a3059405d5e9723ab37bb83cfdb8163f186fd93",
+  "bytes": 167468
+ },
+ "totals": {
+  "files": 3326,
+  "bytes": 5941009398,
+  "stored_bytes": 755608596
+ },
+ "datasets": {
+  "boosted": {
+   "version": "0a3c0a1e3ce1",
+   "files": 2,
+   "bytes": 16912,
+   "stored_bytes": 2570,
+   "updated_at": "2026-12-19T11:20:22Z"
+  },
+  "characters": {
+   "version": "60d1012a3e42",
+   "files": 256,
+   "bytes": 4581268371,
+   "stored_bytes": 519796864,
+   "updated_at": "2026-12-19T11:20:22Z"
+  },
+  "deaths": {
+   "version": "9e4753c76f06",
+   "files": 91,
+   "bytes": 3990492,
+   "stored_bytes": 592636,
+   "updated_at": "2026-12-19T13:42:51Z"
+  },
+  "directory": {
+   "version": "df748a05621f",
+   "files": 90,
+   "bytes": 417014765,
+   "stored_bytes": 87694544,
+   "updated_at": "2026-12-19T11:20:22Z"
+  },
+  "guild-discovery": {
+   "version": "50d01a39d9b2",
+   "files": 1,
+   "bytes": 686,
+   "stored_bytes": 409,
+   "updated_at": "2026-12-19T13:42:51Z"
+  },
+  "guild-rankings": {
+   "version": "fc509c5969ff",
+   "files": 8,
+   "bytes": 375626,
+   "stored_bytes": 59036,
+   "updated_at": "2026-12-19T13:42:51Z"
+  },
+  "guilds": {
+   "version": "e9db8a42586b",
+   "files": 257,
+   "bytes": 158836739,
+   "stored_bytes": 18816718,
+   "updated_at": "2026-12-19T13:42:51Z"
+  },
+  "health": {
+   "version": "5d1628ad1799",
+   "files": 1,
+   "bytes": 2390,
+   "stored_bytes": 895,
+   "updated_at": "2026-12-19T13:42:51Z"
+  },
+  "history-status": {
+   "version": "6662eae308b1",
+   "files": 1,
+   "bytes": 1393,
+   "stored_bytes": 492,
+   "updated_at": "2026-12-19T11:20:22Z"
+  },
+  "history": {
+   "version": "ba62ddc14869",
+   "files": 363,
+   "bytes": 8571205,
+   "stored_bytes": 2898736,
+   "updated_at": "2026-12-19T13:42:51Z"
+  },
+  "houses": {
+   "version": "3cf60e184284",
+   "files": 90,
+   "bytes": 26096709,
+   "stored_bytes": 1189438,
+   "updated_at": "2026-12-19T12:37:04Z"
+  },
+  "killstats": {
+   "version": "9c43bb513c1f",
+   "files": 211,
+   "bytes": 13339450,
+   "stored_bytes": 1548378,
+   "updated_at": "2026-12-19T09:14:44Z"
+  },
+  "meta": {
+   "version": "a87b9b8f7b38",
+   "files": 1,
+   "bytes": 288,
+   "stored_bytes": 236,
+   "updated_at": "2026-12-19T11:20:22Z"
+  },
+  "population": {
+   "version": "dd1966069283",
+   "files": 644,
+   "bytes": 10828571,
+   "stored_bytes": 2390257,
+   "updated_at": "2026-12-19T13:42:51Z"
+  },
+  "rankings": {
+   "version": "b50505bb0919",
+   "files": 546,
+   "bytes": 15735560,
+   "stored_bytes": 3125498,
+   "updated_at": "2026-12-19T13:42:51Z"
+  },
+  "search": {
+   "version": "3dcd383fadc5",
+   "files": 673,
+   "bytes": 700547792,
+   "stored_bytes": 116966709,
+   "updated_at": "2026-12-19T11:20:22Z"
+  },
+  "worlds": {
+   "version": "169139b10166",
+   "files": 91,
+   "bytes": 4382449,
+   "stored_bytes": 525180,
+   "updated_at": "2026-12-19T13:42:51Z"
+  }
+ }
+}
